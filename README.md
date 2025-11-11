@@ -24,5 +24,33 @@ Across all datasets, the proposed framework achieves **up to 93% reduction in un
 
 ---
 
-## 📁 Repository Structure
+## 📊 Datasets Used
 
+### ✅ 1. Purchase-100 (Membership Inference Benchmark)
+- Kaggle: https://www.kaggle.com/datasets/sansuthi/purchase-100  
+- GitHub mirror: https://github.com/AshwiniAnand/membership-inference-evaluation  
+
+### ✅ 2. CIFAR-10
+- Official site: https://www.cs.toronto.edu/~kriz/cifar.html  
+- PyTorch dataset loader: https://pytorch.org/vision/stable/datasets.html#cifar  
+
+### ✅ 3. Adult (Census Income)
+- UCI Repository: https://archive.ics.uci.edu/ml/datasets/adult  
+- Kaggle mirror: https://www.kaggle.com/datasets/wenruliu/adult-income-dataset  
+
+All datasets are automatically downloaded by the preprocessing scripts on first run.
+
+---
+
+| Dataset      | Accuracy Drop After Unlearning | Computation Reduction |
+| ------------ | ------------------------------ | --------------------- |
+| Purchase-100 | ~0.2%                          | Up to 93%             |
+| CIFAR-10     | ~0.1–0.2%                      | Up to 78%             |
+| Adult Income | ~0.2%                          | Up to 81%             |
+
+
+For questions or collaboration:
+
+Burak Ağgül – burakaggul@subu.edu.tr
+
+Kaan Arık – kaanarik@subu.edu.tr
